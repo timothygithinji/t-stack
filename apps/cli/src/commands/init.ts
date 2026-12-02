@@ -1,12 +1,7 @@
 import { existsSync } from "node:fs";
 import * as p from "@clack/prompts";
-import {
-  type FieldMeta,
-  type InitDecisions,
-  initSchema,
-  validateDecisions,
-  walkFields,
-} from "@t-stack/schema";
+import type { FieldMeta, InitDecisions } from "@t-stack/schema";
+import { initSchema, validateDecisions, walkFields } from "@t-stack/schema";
 import { defineCommand } from "citty";
 import { execa } from "execa";
 import { isAbsolute, join, resolve } from "pathe";

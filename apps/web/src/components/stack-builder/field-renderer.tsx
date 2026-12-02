@@ -1,18 +1,18 @@
+import type { ValueAvailability } from "@t-stack/schema";
 import {
   evaluateField,
   fieldMeta,
   initSchema,
   isFieldVisible,
-  type ValueAvailability,
 } from "@t-stack/schema";
 import { Terminal } from "lucide-react";
 import { useMemo } from "react";
-import {
-  CATEGORIES,
-  type CategoryDef,
-  type GroupedField,
-  type SelectOption,
+import type {
+  CategoryDef,
+  GroupedField,
+  SelectOption,
 } from "@/lib/stack-builder/categories";
+import { CATEGORIES } from "@/lib/stack-builder/categories";
 import { enumChoicesForField } from "@/lib/stack-builder/schema-helpers";
 import type { DraftStack } from "@/lib/stack-builder/types";
 import { cn } from "@/lib/utils";

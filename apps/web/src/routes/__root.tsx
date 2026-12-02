@@ -4,7 +4,8 @@ import {
   Scripts,
   createRootRoute,
 } from "@tanstack/react-router";
-import { type ReactNode, useEffect } from "react";
+import type { ReactNode } from "react";
+import { useEffect } from "react";
 import { THEME_INIT_SCRIPT } from "@/lib/theme";
 import "../styles.css";
 

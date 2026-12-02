@@ -1,13 +1,8 @@
 #!/usr/bin/env node
 import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
-import {
-  type ArgsDef,
-  type CommandDef,
-  defineCommand,
-  runMain,
-  showUsage as defaultShowUsage,
-} from "citty";
+import type { ArgsDef, CommandDef } from "citty";
+import { defineCommand, runMain, showUsage as defaultShowUsage } from "citty";
 import { dirname, join } from "pathe";
 import deployCommand from "./commands/deploy.js";
 import destroyCommand from "./commands/destroy.js";

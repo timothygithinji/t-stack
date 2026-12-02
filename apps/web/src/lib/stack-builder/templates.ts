@@ -1,8 +1,5 @@
-import {
-  type InMemoryFile,
-  overlay,
-  renderInMemory,
-} from "@t-stack/templating/in-memory";
+import type { InMemoryFile } from "@t-stack/templating/in-memory";
+import { overlay, renderInMemory } from "@t-stack/templating/in-memory";
 import { TEMPLATE_FILES } from "@/lib/generated/templates";
 import type { DraftStack } from "./types";
 

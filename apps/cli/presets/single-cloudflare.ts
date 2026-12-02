@@ -1,9 +1,7 @@
-import {
-  type PluginStep,
-  runParallel,
-  runPluginGraph,
-} from "../src/core/plugin-graph.js";
-import { type Ctx, definePreset } from "../src/core/preset.js";
+import type { PluginStep } from "../src/core/plugin-graph.js";
+import { runParallel, runPluginGraph } from "../src/core/plugin-graph.js";
+import type { Ctx } from "../src/core/preset.js";
+import { definePreset } from "../src/core/preset.js";
 import * as cf from "../src/plugins/cloudflare.js";
 import * as doppler from "../src/plugins/doppler.js";
 import { createGithubClient } from "../src/plugins/github.js";

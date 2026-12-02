@@ -14,12 +14,8 @@
  *   5. interactive prompt with disabled values filtered + logged.
  */
 import * as p from "@clack/prompts";
-import {
-  type FieldMeta,
-  fieldMeta,
-  evaluateField,
-  walkFields,
-} from "@t-stack/schema";
+import type { FieldMeta } from "@t-stack/schema";
+import { fieldMeta, evaluateField, walkFields } from "@t-stack/schema";
 import type { ArgsDef } from "citty";
 import { z } from "zod";
 

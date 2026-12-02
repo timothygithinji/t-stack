@@ -1,6 +1,7 @@
 import { copyFile, readFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
-import { type CommentJSONValue, parse as parseJsonc } from "comment-json";
+import type { CommentJSONValue } from "comment-json";
+import { parse as parseJsonc } from "comment-json";
 import { dirname, join } from "pathe";
 import { describe, expect, it } from "vitest";
 import { patchWrangler } from "../../src/plugins/cloudflare.js";

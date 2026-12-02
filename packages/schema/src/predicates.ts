@@ -1,5 +1,6 @@
 import type { z } from "zod";
-import { type FieldMeta, fieldMeta } from "./meta.js";
+import type { FieldMeta } from "./meta.js";
+import { fieldMeta } from "./meta.js";
 
 export type Decisions = Record<string, unknown>;
 
