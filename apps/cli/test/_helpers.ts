@@ -9,7 +9,8 @@ import type {
   Paths,
   PresetDef,
 } from "../src/core/preset.ts";
-import { type StateStore, createStateStore } from "../src/core/state.js";
+import type { StateStore } from "../src/core/state.js";
+import { createStateStore } from "../src/core/state.js";
 import type { TokenBag } from "../src/core/tokens.ts";
 
 export async function makeTempDir(prefix = "t-stack-test-"): Promise<string> {

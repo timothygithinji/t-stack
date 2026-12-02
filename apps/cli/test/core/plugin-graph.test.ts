@@ -1,9 +1,6 @@
 import { describe, expect, it, vi } from "vitest";
-import {
-  type PluginStep,
-  runParallel,
-  runPluginGraph,
-} from "../../src/core/plugin-graph.js";
+import type { PluginStep } from "../../src/core/plugin-graph.js";
+import { runParallel, runPluginGraph } from "../../src/core/plugin-graph.js";
 import { makeTestCtx } from "../_helpers.js";
 
 describe("runPluginGraph", () => {

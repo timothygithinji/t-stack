@@ -1,4 +1,5 @@
-import { DEFAULT_STACK, type DraftStack } from "./types";
+import type { DraftStack } from "./types";
+import { DEFAULT_STACK } from "./types";
 
 /**
  * Render the `t-stack init` command the user copies. Only fields that

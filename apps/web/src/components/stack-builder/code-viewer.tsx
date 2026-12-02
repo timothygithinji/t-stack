@@ -1,9 +1,7 @@
 import { useEffect, useState } from "react";
 import type { RenderedFile } from "@t-stack/templating/in-memory";
-import {
-  type HighlightLine,
-  highlightToTokens,
-} from "@/lib/stack-builder/highlight";
+import type { HighlightLine } from "@/lib/stack-builder/highlight";
+import { highlightToTokens } from "@/lib/stack-builder/highlight";
 
 interface CodeViewerProps {
   file: RenderedFile | null;

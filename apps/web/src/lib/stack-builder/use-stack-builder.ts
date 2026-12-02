@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { generateCommand } from "./command";
-import { type DraftStack, DEFAULT_STACK } from "./types";
+import type { DraftStack } from "./types";
+import { DEFAULT_STACK } from "./types";
 import { decodeStack, encodeStack } from "./url";
 
 const LEADING_QUESTION_MARK = /^\?/u;

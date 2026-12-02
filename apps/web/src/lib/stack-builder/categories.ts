@@ -1,3 +1,4 @@
+import type { LucideIcon } from "lucide-react";
 import {
   Atom,
   Banknote,
@@ -22,7 +23,6 @@ import {
   Layers,
   Leaf,
   Lock,
-  type LucideIcon,
   Network,
   Package,
   PackageOpen,

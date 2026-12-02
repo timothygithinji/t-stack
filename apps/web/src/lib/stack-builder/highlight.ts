@@ -1,7 +1,8 @@
 // Use the core entry + explicit lang imports so Vite tree-shakes the
 // hundreds of unused TextMate grammars. (`shiki`'s default barrel pulls
 // every lang into the bundle.)
-import { createHighlighterCore, type HighlighterCore } from "shiki/core";
+import type { HighlighterCore } from "shiki/core";
+import { createHighlighterCore } from "shiki/core";
 import { createOnigurumaEngine } from "shiki/engine/oniguruma";
 
 type Lang =

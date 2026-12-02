@@ -1,4 +1,5 @@
-import { type DraftStack, DEFAULT_STACK } from "./types";
+import type { DraftStack } from "./types";
+import { DEFAULT_STACK } from "./types";
 
 /**
  * Shareable URL serialisation. Each axis gets a 1-3 char query param so the
